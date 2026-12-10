@@ -1,6 +1,6 @@
 # Sources des skills
 
-Copie telle quelle (dossiers complets) depuis GitHub, aux commits indiqués. Aucune réécriture du contenu des skills.
+Installés dans ce dépôt sous `.cursor/skills/`. Copie telle quelle (dossiers complets) depuis GitHub, aux commits indiqués. Aucune réécriture du contenu des skills.
 
 | Skill | Dépôt source | Chemin source | Commit | Licence |
 | --- | --- | --- | --- | --- |

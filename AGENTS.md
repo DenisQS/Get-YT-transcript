@@ -1,6 +1,6 @@
 # AGENTS.md — Get-YT-transcript
 
-## Skills (`.agents/skills/`)
+## Skills (`.cursor/skills/`)
 
 Lire et suivre le skill adapté avant d’agir :
 
@@ -12,7 +12,7 @@ Lire et suivre le skill adapté avant d’agir :
 | `webapp-testing` | Test dans un navigateur de l’extension Chrome |
 | `impeccable` | Interface d’après maquette |
 
-Provenance détaillée : `.agents/skills/SOURCES.md`.
+Provenance détaillée : `.cursor/skills/SOURCES.md`.
 
 ## Règle de livraison
 

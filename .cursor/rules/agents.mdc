@@ -1,0 +1,10 @@
+---
+description: Règles du dépôt — lire AGENTS.md
+alwaysApply: true
+---
+
+Lire et suivre `AGENTS.md` à la racine avant d’agir.
+Skills sous `.cursor/skills/` : `tdd` (nouvelle fonction), `diagnosing-bugs` (bogue), `pr` + `code-review` (PR), `webapp-testing` (test navigateur de l’extension), `impeccable` (UI d’après maquette).
+Livraison : PR en brouillon avec preuve (changements, pourquoi, preuve, SHA vérifié, limites) ; tests et relecture sur le même commit.
+Fusion : Steve · Développeur a le droit de fusionner en toute circonstance connue (décision de Denis du 04/12/2026).
+Missions : utiliser le modèle de fiche de mission dans `AGENTS.md`.
